@@ -1,0 +1,1 @@
+import{f as e,z as t,c as a,o}from"./G91yZaYH.js";const r={layout:"editor",middleware:["editor-auth"]},d=e({...r,__name:"index",setup(c){return t("/editor/course-packs",{replace:!0}),(n,s)=>(o(),a("div"))}});export{d as default};

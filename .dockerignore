@@ -1,0 +1,25 @@
+# Node/pnpm artifacts
+node_modules
+.pnpm-store
+.turbo
+.output
+dist
+
+# Deployment bundles and archives
+earthworm-deployment*
+*.zip
+*.log
+*.mp3
+
+# IDE & system files
+.git
+.gitignore
+.vscode
+.idea
+Thumbs.db
+.DS_Store
+
+# Local volumes or runtime data
+.volumes
+logs
+tmp
